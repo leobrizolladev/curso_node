@@ -10,8 +10,8 @@
   "author": "Matheus <matheus@horadecodar.com.br> (http://www.horadecodar.com.br/)",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.17.1",
-    "mongoose": "^6.0.7",
+    "express": "^4.22.2",
+    "mongoose": "^6.13.10",
     "nodemon": "^2.0.13"
   }
 }
